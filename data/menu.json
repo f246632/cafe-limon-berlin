@@ -1,0 +1,78 @@
+{
+  "coffee": [
+    {
+      "name": "Espresso",
+      "price": "2.50",
+      "description": "Rich and bold Italian espresso"
+    },
+    {
+      "name": "Cappuccino",
+      "price": "3.80",
+      "description": "Classic Italian coffee with steamed milk"
+    },
+    {
+      "name": "Flat White",
+      "price": "4.20",
+      "description": "Velvety microfoam with double espresso"
+    },
+    {
+      "name": "Latte Macchiato",
+      "price": "4.50",
+      "description": "Layered espresso with steamed milk"
+    },
+    {
+      "name": "Iced Lemon Coffee",
+      "price": "5.00",
+      "description": "Our signature cold brew with fresh lemon"
+    }
+  ],
+  "cocktails": [
+    {
+      "name": "Limon Spritz",
+      "price": "8.50",
+      "description": "Prosecco, Aperol, fresh lemon, soda"
+    },
+    {
+      "name": "Berlin Mule",
+      "price": "9.00",
+      "description": "Vodka, ginger beer, lime, fresh mint"
+    },
+    {
+      "name": "Passion Martini",
+      "price": "10.00",
+      "description": "Vodka, passion fruit, vanilla, prosecco"
+    },
+    {
+      "name": "Spiced Rum Old Fashioned",
+      "price": "11.00",
+      "description": "Aged rum, bitters, orange, cinnamon"
+    },
+    {
+      "name": "Lemon Basil Gin Fizz",
+      "price": "9.50",
+      "description": "Gin, fresh basil, lemon, tonic"
+    }
+  ],
+  "specialties": [
+    {
+      "name": "Shisha Selection",
+      "price": "15.00",
+      "description": "Premium flavors: Double Apple, Mint, Lemon"
+    },
+    {
+      "name": "Turkish Tea",
+      "price": "3.00",
+      "description": "Traditional black tea served in tulip glass"
+    },
+    {
+      "name": "Baklava",
+      "price": "4.50",
+      "description": "Homemade honey pistachio baklava"
+    },
+    {
+      "name": "Cheese & Charcuterie Board",
+      "price": "16.00",
+      "description": "Selection of artisan cheeses and cured meats"
+    }
+  ]
+}

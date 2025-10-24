@@ -1,0 +1,674 @@
+/* ===================================
+   CAFÉ LIMON - RESPONSIVE STYLESHEET
+   Mobile-First Media Queries
+   =================================== */
+
+/* ===================================
+   EXTRA LARGE DEVICES (≥1400px)
+   =================================== */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .hero-title {
+    font-size: 4.5rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   LARGE DEVICES (≥1200px)
+   =================================== */
+@media (min-width: 1200px) {
+  .hero-content {
+    max-width: 900px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   MEDIUM DEVICES (≥992px)
+   =================================== */
+@media (min-width: 992px) {
+  /* Navigation */
+  .navbar-menu {
+    gap: var(--spacing-xl);
+  }
+
+  /* Menu Cards - 3 columns */
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Gallery - 3 columns */
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Footer - 4 columns */
+  .footer-content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   TABLETS (≥768px and <992px)
+   =================================== */
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Typography Adjustments */
+  .hero-title {
+    font-size: var(--font-size-5xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-xl);
+  }
+
+  .section-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  /* Navigation */
+  .navbar-menu {
+    gap: var(--spacing-md);
+  }
+
+  .navbar-menu li a {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs);
+  }
+
+  /* Menu Cards - 2 columns */
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  /* Gallery - 2 columns */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+  }
+
+  /* Features - 2 columns */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer - 2 columns */
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Spacing Adjustments */
+  .section {
+    padding: var(--spacing-2xl) 0;
+  }
+}
+
+/* ===================================
+   SMALL TABLETS (≥576px and <768px)
+   =================================== */
+@media (min-width: 576px) and (max-width: 767px) {
+  /* Typography */
+  .hero-title {
+    font-size: var(--font-size-4xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-lg);
+  }
+
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  /* Menu Cards - 2 columns */
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  /* Gallery - 2 columns */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Features - 2 columns */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===================================
+   MOBILE DEVICES (<768px)
+   =================================== */
+@media (max-width: 767px) {
+  /* Root Variables - Mobile Adjustments */
+  :root {
+    --spacing-3xl: 4rem;
+    --spacing-2xl: 3rem;
+    --spacing-xl: 2rem;
+  }
+
+  /* Typography */
+  h1 {
+    font-size: var(--font-size-4xl);
+  }
+
+  h2 {
+    font-size: var(--font-size-3xl);
+  }
+
+  h3 {
+    font-size: var(--font-size-2xl);
+  }
+
+  /* Navigation - Mobile Menu */
+  .navbar .container {
+    padding-top: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+  }
+
+  .navbar-brand {
+    font-size: var(--font-size-xl);
+  }
+
+  .navbar-toggle {
+    display: flex;
+    z-index: var(--z-fixed);
+  }
+
+  .navbar-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+    background: var(--color-white);
+    flex-direction: column;
+    padding: var(--spacing-3xl) var(--spacing-lg);
+    box-shadow: var(--shadow-2xl);
+    transition: right var(--transition-base);
+    gap: var(--spacing-md);
+    align-items: flex-start;
+    overflow-y: auto;
+  }
+
+  .navbar-menu.active {
+    right: 0;
+  }
+
+  .navbar-menu li {
+    width: 100%;
+  }
+
+  .navbar-menu li a {
+    display: block;
+    width: 100%;
+    padding: var(--spacing-sm);
+    font-size: var(--font-size-lg);
+  }
+
+  /* Mobile Menu Overlay */
+  .navbar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-base);
+    z-index: calc(var(--z-fixed) - 1);
+  }
+
+  .navbar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Hero Section */
+  .hero {
+    min-height: 500px;
+    height: 80vh;
+  }
+
+  .hero-content {
+    padding: var(--spacing-md);
+  }
+
+  .hero-title {
+    font-size: var(--font-size-4xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+    gap: var(--spacing-sm);
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  /* Sections */
+  .section {
+    padding: var(--spacing-2xl) 0;
+  }
+
+  .section-header {
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .section-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .section-description {
+    font-size: var(--font-size-base);
+  }
+
+  /* Menu Cards - Single Column */
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .menu-card-image {
+    height: 200px;
+  }
+
+  /* Gallery - Single Column */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .gallery-item {
+    height: 250px;
+  }
+
+  /* Features - Single Column */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .feature-card {
+    padding: var(--spacing-lg);
+  }
+
+  .feature-icon {
+    width: 60px;
+    height: 60px;
+    font-size: var(--font-size-2xl);
+  }
+
+  /* Footer - Single Column */
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .footer {
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+  }
+
+  /* Buttons */
+  .btn {
+    width: 100%;
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+
+  /* Forms */
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: var(--font-size-base);
+  }
+}
+
+/* ===================================
+   EXTRA SMALL DEVICES (<576px)
+   =================================== */
+@media (max-width: 575px) {
+  /* Container Padding */
+  .container,
+  .container-fluid {
+    padding: 0 var(--spacing-sm);
+  }
+
+  /* Typography - Extra Small */
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-base);
+  }
+
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  /* Navigation */
+  .navbar-brand {
+    font-size: var(--font-size-lg);
+  }
+
+  .navbar-brand .logo-icon {
+    font-size: var(--font-size-2xl);
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 400px;
+  }
+
+  .hero-content {
+    padding: var(--spacing-sm);
+  }
+
+  /* Spacing Adjustments */
+  .section {
+    padding: var(--spacing-xl) 0;
+  }
+
+  /* Menu Cards */
+  .menu-card-content {
+    padding: var(--spacing-md);
+  }
+
+  .menu-card-title {
+    font-size: var(--font-size-lg);
+  }
+
+  .menu-card-price {
+    font-size: var(--font-size-xl);
+  }
+
+  /* Gallery */
+  .gallery-item {
+    height: 200px;
+  }
+
+  /* Features */
+  .feature-card {
+    padding: var(--spacing-md);
+  }
+
+  .feature-icon {
+    width: 50px;
+    height: 50px;
+    font-size: var(--font-size-xl);
+  }
+
+  .feature-title {
+    font-size: var(--font-size-lg);
+  }
+}
+
+/* ===================================
+   LANDSCAPE MOBILE (<768px height)
+   =================================== */
+@media (max-height: 768px) and (orientation: landscape) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: var(--spacing-2xl) 0;
+  }
+
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .hero-subtitle {
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-md);
+  }
+}
+
+/* ===================================
+   TABLET LANDSCAPE (768px - 1024px)
+   =================================== */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .navbar-menu {
+    gap: var(--spacing-sm);
+  }
+
+  .navbar-menu li a {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-sm);
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===================================
+   PRINT STYLES
+   =================================== */
+@media print {
+  /* Hide Navigation and Footer */
+  .navbar,
+  .footer,
+  .btn,
+  .navbar-toggle {
+    display: none !important;
+  }
+
+  /* Reset Colors for Print */
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+
+  /* Page Breaks */
+  .section {
+    page-break-inside: avoid;
+  }
+
+  /* Remove Animations */
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ===================================
+   HIGH DPI DISPLAYS (Retina)
+   =================================== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Enhance image quality for retina displays */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* ===================================
+   TOUCH DEVICE OPTIMIZATIONS
+   =================================== */
+@media (hover: none) and (pointer: coarse) {
+  /* Increase tap targets for touch devices */
+  .navbar-menu li a,
+  .btn,
+  .social-icon,
+  .menu-card-order {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Remove hover effects on touch devices */
+  .menu-card:hover,
+  .gallery-item:hover,
+  .feature-card:hover {
+    transform: none;
+  }
+
+  /* Simplify transitions for better performance */
+  * {
+    transition-duration: 0.2s !important;
+  }
+}
+
+/* ===================================
+   DARK MODE SUPPORT
+   =================================== */
+@media (prefers-color-scheme: dark) {
+  /* Optional: Add dark mode styles if needed */
+  /* Currently maintaining light theme for cafe aesthetic */
+}
+
+/* ===================================
+   RESPONSIVE UTILITIES
+   =================================== */
+
+/* Hide on Mobile */
+@media (max-width: 767px) {
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* Hide on Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+/* Hide on Desktop */
+@media (min-width: 992px) {
+  .hide-desktop {
+    display: none !important;
+  }
+}
+
+/* Show only on Mobile */
+.show-mobile {
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  .show-mobile {
+    display: block !important;
+  }
+}
+
+/* Show only on Tablet */
+.show-tablet {
+  display: none !important;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .show-tablet {
+    display: block !important;
+  }
+}
+
+/* Show only on Desktop */
+.show-desktop {
+  display: none !important;
+}
+
+@media (min-width: 992px) {
+  .show-desktop {
+    display: block !important;
+  }
+}
+
+/* ===================================
+   CONTAINER QUERIES (Modern Browsers)
+   =================================== */
+@supports (container-type: inline-size) {
+  .menu-card {
+    container-type: inline-size;
+  }
+
+  @container (max-width: 300px) {
+    .menu-card-title {
+      font-size: var(--font-size-base);
+    }
+
+    .menu-card-price {
+      font-size: var(--font-size-xl);
+    }
+  }
+}
+
+/* ===================================
+   ACCESSIBILITY - REDUCED MOTION
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ===================================
+   RESPONSIVE GRID UTILITIES
+   =================================== */
+@media (max-width: 767px) {
+  .grid-mobile-1 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .grid-tablet-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .grid-desktop-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-desktop-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

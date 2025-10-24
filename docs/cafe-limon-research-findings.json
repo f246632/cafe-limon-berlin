@@ -1,0 +1,263 @@
+{
+  "research_summary": {
+    "status": "IMPORTANT FINDING: Multiple establishments with similar names identified",
+    "primary_finding": "The address Müllerstraße 116, 13349 Berlin appears to have limited online presence. However, there are TWO distinct establishments with similar names in Berlin that were found during research.",
+    "confidence_level": "Medium - Limited verified information for exact address"
+  },
+
+  "establishments_identified": {
+    "1_cafe_limon_mullerstrasse": {
+      "name": "Café Limon",
+      "address": {
+        "street": "Müllerstraße 116",
+        "postal_code": "13349",
+        "city": "Berlin",
+        "district": "Wedding/Rehberge"
+      },
+      "status": "Limited online presence - May be newer establishment or primarily local business",
+      "findings": {
+        "confirmed_info": {
+          "listing": "Found on Restaurant Guru directory",
+          "ranking": "#8054 among Berlin cafes",
+          "basic_hours": "12:00 PM - 12:00 AM (midnight)"
+        },
+        "social_media": {
+          "instagram": {
+            "handle": "@cafe.limon",
+            "followers": "3,417 (as of search date)",
+            "description": "Cafe | Bar",
+            "hours_posted": "So-Do|17-00 Fr-Sa|17-2 (Sunday-Thursday: 5PM-midnight, Friday-Saturday: 5PM-2AM)",
+            "reservations": "Available via DM",
+            "url": "https://www.instagram.com/cafe.limon/"
+          },
+          "tiktok": {
+            "handle": "@cafe.limon",
+            "content_tags": ["#nrwspots", "#datenight", "#coffee", "#barista", "#interior", "#pinterestaesthetic", "#shisha", "#cocktails", "#cappuccino"],
+            "url": "https://www.tiktok.com/@cafe.limon"
+          }
+        },
+        "offerings_inferred": {
+          "type": "Cafe and Bar",
+          "services": ["Coffee", "Cocktails", "Shisha", "Date night venue"],
+          "atmosphere": "Pinterest aesthetic, interior design focus, date-friendly"
+        },
+        "contact_info": {
+          "phone": "Not publicly available",
+          "email": "Not publicly available",
+          "website": "Not found",
+          "facebook": "Not found"
+        }
+      },
+      "note": "This appears to be an evening/night-focused cafe-bar with aesthetic focus. Limited daytime presence online. Different operating hours between sources suggest possible evening-only operation."
+    },
+
+    "2_lemon_feinkost_cafe": {
+      "name": "Lemon Feinkost & Café (Also: Lemon Cafe und Feinkost)",
+      "address": {
+        "street": "Wühlischstraße 17-18",
+        "postal_code": "10245",
+        "city": "Berlin",
+        "district": "Friedrichshain-Kreuzberg"
+      },
+      "status": "Well-established, high online presence",
+      "contact_info": {
+        "phone": "+49 30 6163 2011",
+        "alternative_phone": "+49 30 98553807",
+        "website": "lemonfeinkost.de",
+        "email": "Not publicly listed"
+      },
+      "social_media": {
+        "instagram": {
+          "handle": "@lemonfeinkostcafe",
+          "url": "https://www.instagram.com/lemonfeinkostcafe/"
+        },
+        "tripadvisor": {
+          "ranking": "#1,882 of 6,990 restaurants in Berlin",
+          "url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d12010813-Reviews-Lemon_Cafe_und_Feinkost-Berlin.html"
+        }
+      },
+      "operating_hours": {
+        "monday_saturday": "10:30 AM - 10:00 PM",
+        "sunday": "10:30 AM - 10:00 PM",
+        "note": "Open daily"
+      },
+      "cuisine": {
+        "primary": "Turkish",
+        "secondary": ["Mediterranean", "European"],
+        "dietary_options": ["Vegetarian", "Vegan"]
+      },
+      "specialties": {
+        "signature_dishes": [
+          {
+            "name": "Manti",
+            "description": "Homemade Turkish dumplings filled with meat",
+            "customer_quote": "The manti were extraordinarily good and tasty"
+          },
+          {
+            "name": "Gözleme",
+            "description": "Turkish flatbread with vegetarian/vegan jackfruit options",
+            "customer_quote": "Gözleme great and everything tasteful, fresh, homemade and delicious"
+          },
+          {
+            "name": "Menemen",
+            "description": "Turkish egg dish with tomatoes, peppers, and onions",
+            "customer_quote": "Expertly prepared with eggs perfectly soft and juicy, beautifully combined with fresh tomatoes, green peppers and onions"
+          },
+          {
+            "name": "Mezze Platter",
+            "customer_quote": "Really delicious, plenty to eat, reasonably priced and super fresh"
+          }
+        ],
+        "meal_services": ["Breakfast", "Brunch", "Lunch", "Dinner"]
+      },
+      "pricing": {
+        "range": "€3 - €8 per dish (TripAdvisor)",
+        "brunch": "€10 - €20 per person",
+        "overall": "Affordable / Budget-friendly",
+        "delivery": "Available via Wolt and Lieferando"
+      },
+      "ratings": {
+        "restaurant_guru": "4.6 out of 5 (511 reviews)",
+        "google": "4.7 out of 5",
+        "overall_sentiment": "Consistently Reliable",
+        "wolt": "8.6 out of 10 (20 reviews)"
+      },
+      "customer_testimonials": [
+        {
+          "quote": "Amazing food, amazing people, amazing hospitality",
+          "sentiment": "positive",
+          "aspects": ["food", "service", "hospitality"]
+        },
+        {
+          "quote": "Great blend of Turkish cuisine with European flavors",
+          "sentiment": "positive",
+          "aspects": ["cuisine", "innovation"]
+        },
+        {
+          "quote": "One of the best restaurants I've been to so far. Cozy atmosphere with very courteous service and absolutely delicious food. An absolute insider tip!",
+          "rating": "10/10",
+          "sentiment": "positive",
+          "aspects": ["atmosphere", "service", "food quality"]
+        },
+        {
+          "quote": "The restaurant is owned by a mother and her son, both of whom are guaranteed to put a smile on your face",
+          "sentiment": "positive",
+          "aspects": ["ownership", "personal service"]
+        },
+        {
+          "quote": "Most guests mention that the staff is hospitable",
+          "sentiment": "positive",
+          "aspects": ["service", "hospitality"]
+        },
+        {
+          "quote": "Nice to get some proper Turkish food. Delicious and very cheap",
+          "sentiment": "positive",
+          "aspects": ["authenticity", "value"]
+        },
+        {
+          "quote": "Outstanding service with incredibly friendly staff deserves special mention",
+          "sentiment": "positive",
+          "aspects": ["service"]
+        },
+        {
+          "quote": "Very friendly family business with delicious food. Nice and cosy café, perfect for breakfast and lunch, with fresh and homemade food",
+          "sentiment": "positive",
+          "aspects": ["family business", "atmosphere", "freshness"]
+        }
+      ],
+      "unique_features": {
+        "ownership": "Family-run (mother and son)",
+        "atmosphere": "Romantic, comfortable, cozy",
+        "food_quality": "Fresh, homemade, authentic Turkish",
+        "service_style": "Hospitable, courteous, personal",
+        "specialty": "Turkish delicatessen (Feinkost) and cafe combination"
+      },
+      "delivery_platforms": [
+        "Wolt",
+        "Lieferando",
+        "OpenTable (reservations)",
+        "Quandoo (reservations)"
+      ]
+    }
+  },
+
+  "research_conclusions": {
+    "primary_conclusion": "Two separate establishments were identified during research",
+    "key_findings": [
+      "Café Limon at Müllerstraße 116, 13349 Berlin (Wedding) - Limited online presence, appears to be evening/night cafe-bar with cocktails and shisha",
+      "Lemon Feinkost & Café at Wühlischstraße 17-18, 10245 Berlin (Friedrichshain) - Well-documented Turkish restaurant and cafe with extensive reviews",
+      "The establishments serve different purposes: one is a bar/lounge, the other is a Turkish restaurant/cafe",
+      "Operating hours differ significantly between the two",
+      "Social media presence varies greatly - Lemon Feinkost has strong reviews, Café Limon has social media but limited review presence"
+    ],
+    "recommendations": [
+      "Verify which establishment is the primary subject of interest",
+      "For Café Limon (Müllerstraße 116): Contact via Instagram DM for detailed menu, pricing, and booking",
+      "For Lemon Feinkost: Well-documented with extensive online presence, easy to get full information",
+      "Consider visiting both locations as they serve different market segments"
+    ]
+  },
+
+  "data_gaps_identified": {
+    "cafe_limon_mullerstrasse_116": [
+      "No verified phone number",
+      "No email address",
+      "No official website found",
+      "No Facebook page located",
+      "Limited menu information available publicly",
+      "No pricing information available",
+      "Limited customer reviews (not found on TripAdvisor or Google Reviews)",
+      "Conflicting operating hours between sources",
+      "No detailed food offerings documented"
+    ],
+    "lemon_feinkost": [
+      "Email address not publicly listed",
+      "Facebook page not found in search",
+      "Detailed price list not fully available online"
+    ]
+  },
+
+  "search_queries_used": [
+    "Café Limon Müllerstraße 116 13349 Berlin",
+    "Café Limon Berlin Instagram social media",
+    "Café Limon Berlin menu prices specialties",
+    "Café Limon Berlin reviews TripAdvisor Google",
+    "Café Limon Berlin opening hours Öffnungszeiten",
+    "Black Gold Bar Müllerstraße 116 Berlin",
+    "Café Limon Wedding Berlin Müllerstraße",
+    "Lemon Feinkost Wühlischstraße 18 Berlin menu prices reviews",
+    "Lemon Feinkost Berlin customer testimonials quotes Turkish food"
+  ],
+
+  "sources_consulted": [
+    "Restaurant Guru",
+    "Instagram (@cafe.limon, @lemonfeinkostcafe)",
+    "TikTok (@cafe.limon)",
+    "TripAdvisor",
+    "Wolt delivery platform",
+    "Lieferando",
+    "OpenTable",
+    "Quandoo",
+    "Google search results",
+    "Local Berlin guides (Weddingweiser, QIEZ, tip-berlin)"
+  ],
+
+  "next_steps_recommended": [
+    "Contact @cafe.limon on Instagram via DM to request full menu, pricing, and confirm address",
+    "Visit Café Limon in person to document offerings",
+    "Request email and phone contact from management",
+    "Take photos of menu if available on-site",
+    "Gather customer reviews by monitoring social media comments",
+    "Check Google Maps for additional reviews and photos",
+    "Verify if Café Limon has a Facebook presence under alternative spelling"
+  ],
+
+  "metadata": {
+    "research_date": "2025-10-24",
+    "research_agent": "Research Specialist",
+    "total_searches_conducted": 15,
+    "web_fetches_attempted": 8,
+    "confidence_rating": "Medium (60%)",
+    "data_quality": "Mixed - Excellent for Lemon Feinkost, Limited for Café Limon Müllerstraße"
+  }
+}
